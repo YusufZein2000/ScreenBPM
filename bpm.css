@@ -1,0 +1,25 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: bottom;
+    background-color: darkblue;
+    flex-direction: column;
+}
+#textarea{
+    border-radius: 15px;
+    background-color: rgb(41, 41, 41);
+    color: whitesmoke;
+    text-align: center;
+    vertical-align: middle;
+}
+#warning{
+    font-size: 10px;
+}
+.empty{
+    background-color: rgba(240, 248, 255, 0);
+    color: rgba(240, 248, 255, 0);
+}
+.red{
+    color: red;
+}
